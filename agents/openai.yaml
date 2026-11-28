@@ -1,0 +1,4 @@
+interface:
+  display_name: "EduEditer 数学题转写"
+  short_description: "把数学题图片转成可编辑的 WSD，使用原生公式和几何工具复刻配图"
+  default_prompt: "用 $eduediter-math-transcribe 把这些数学题图片转成 WSD，按题意确定各点并用 EduEditer 重画配图。"
